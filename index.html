@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solución Cirilo — Fabricantes de ferretería y cerrajería</title>
+<meta name="description" content="Fabricamos arandelas, cerrojos, bisagras, aldabas, ángulos, abrazaderas, ganchos y tambores para puerta enrollable. Venta por mayor y menor. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#002146">
+<meta property="og:title" content="Solución Cirilo — Fabricantes de ferretería y cerrajería">
+<meta property="og:description" content="Fabricamos arandelas, cerrojos, bisagras, aldabas, ángulos, abrazaderas, ganchos y tambores para puerta enrollable. Venta por mayor y menor. Cotiza por WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/brand/logo-azul.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header on-dark">
+  <div class="wrap bar">
+    <a href="#inicio" class="logo" aria-label="Solución Cirilo, inicio"><img src="img/brand/logo-blanco.svg" alt="Solución Cirilo" width="150" height="64"></a>
+    <nav id="mainnav" class="nav" aria-label="Principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#productos">Productos</a>
+      <a href="#como">Cómo cotizar</a>
+      <a href="#contacto">Contacto</a>
+      <a href="catalogo.html" class="nav-cat">Catálogo</a>
+    </nav>
+    <div class="bar-actions">
+      <button class="btn-quote" type="button" data-open-quote aria-label="Abrir mi cotización">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>
+        <span class="lbl">Mi cotización</span>
+        <span class="count" id="quoteCount" aria-live="polite">0</span>
+      </button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="hero on-dark" id="inicio">
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy" id="shake">
+      <h1><span class="sr">Fabricamos ferretería y cerrajería. Tú eliges la medida.</span>
+        <span aria-hidden="true"><span class="l1">Fabricamos</span><span class="stage"><span class="ram" id="ram"></span><span class="word" id="word">ARANDELAS</span></span><span class="l3">Tú eliges la medida.</span></span></h1>
+      <p class="lead">Arma tu lista de productos y coordina la venta con nosotros por WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="catalogo.html">Ver catálogo</a>
+        <a class="btn btn-ghost" href="https://wa.me/51983457198?text=Hola%20Soluci%C3%B3n%20Cirilo%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+          <span>Escribir por <span translate="no">WhatsApp</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="tape" aria-hidden="true"><div class="tape-inner"></div></div>
+</section>
+
+<section class="facts" aria-label="Datos de la empresa">
+  <ul class="wrap facts-list">
+    <li data-reveal><strong><span data-count="16">16</span>&nbsp;años</strong><span>fabricando</span></li>
+    <li data-reveal style="--d:90ms"><strong>Mayor y menor</strong><span>desde una pieza hasta un millar</span></li>
+    <li data-reveal style="--d:180ms"><strong><span data-stat="lines" data-count>18</span> líneas</strong><span>de producto</span></li>
+    <li data-reveal style="--d:270ms"><strong>Lun–Sáb</strong><span>desde las 7:30</span></li>
+  </ul>
+</section>
+
+<section class="taller" id="nosotros" aria-labelledby="h-nosotros">
+  <div class="wrap taller-grid">
+    <div class="taller-photos">
+      <figure class="shot shot-main" data-reveal>
+        <div class="shot-in">
+          <div class="shot-guide">
+            <span class="shot-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+            <span class="shot-lbl">Foto pendiente</span>
+            <strong>El equipo en el taller</strong>
+            <span class="shot-tip">Todo el equipo frente a las máquinas, con ropa de trabajo. Foto horizontal, de día, que se vean las caras.</span>
+          </div>
+          <img src="img/fotos/equipo.webp" alt="Taller de Solución Cirilo con sus prensas troqueladoras y un operario trabajando" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </figure>
+      <figure class="shot shot-video shot-detail" data-reveal>
+        <div class="shot-in">
+          <video src="img/fotos/detalle.mp4" poster="img/fotos/detalle-poster.webp" muted loop playsinline preload="none" aria-label="Mano moviendo arandelas recién fabricadas en el taller"></video>
+        </div>
+        <button class="vid-toggle" type="button" aria-label="Pausar video"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+      </figure>
+    </div>
+    <div class="taller-copy">
+      <h2 id="h-nosotros" data-reveal data-split>Lo fabricamos nosotros, pieza por pieza</h2>
+      <p class="big" data-reveal style="--d:80ms">Ferretería y cerrajería hecha en nuestro propio taller.</p>
+      <ul class="points">
+        <li data-reveal style="--d:140ms"><h3>Por mayor y por menor</h3><p>Por kilo, ciento, millar o unidad.</p></li>
+        <li data-reveal style="--d:200ms"><h3>Medidas y acabados</h3><p>Negro, zincado y tropicalizado.</p></li>
+        <li data-reveal style="--d:260ms"><h3>Trato directo</h3><p>Cotizas por WhatsApp, sin intermediarios.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="route" aria-labelledby="h-route">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2 id="h-route" data-split>Del taller a tu pedido</h2>
+    </div>
+    <div class="route-line" aria-hidden="true"><span></span></div>
+    <ol class="route-list">
+      <li><figure class="shot shot-tall" data-reveal>
+        <div class="shot-in">
+          <div class="shot-guide">
+            <span class="shot-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+            <span class="shot-lbl">Foto pendiente</span>
+            <strong>Fabricando</strong>
+            <span class="shot-tip">Un operario trabajando en la prensa o la troqueladora, con piezas saliendo. Foto vertical.</span>
+          </div>
+          <img src="img/fotos/fabricacion.webp" alt="Arandelas recién troqueladas junto a la prensa y la plancha de acero perforada" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </figure>
+        <div class="route-txt" data-reveal style="--d:80ms"><h3>Fabricamos</h3></div></li>
+      <li><figure class="shot shot-tall" data-reveal>
+        <div class="shot-in">
+          <div class="shot-guide">
+            <span class="shot-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+            <span class="shot-lbl">Foto pendiente</span>
+            <strong>Acabado y revisión</strong>
+            <span class="shot-tip">Piezas en negro y zincadas, separadas por medida, y alguien revisándolas. Foto vertical.</span>
+          </div>
+          <img src="img/fotos/acabado.webp" alt="Manos revisando capuchones rojos recién terminados" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </figure>
+        <div class="route-txt" data-reveal style="--d:80ms"><h3>Damos el acabado</h3></div></li>
+      <li><figure class="shot shot-tall" data-reveal>
+        <div class="shot-in">
+          <div class="shot-guide">
+            <span class="shot-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+            <span class="shot-lbl">Foto pendiente</span>
+            <strong>Almacén</strong>
+            <span class="shot-tip">Estantes con la mercadería ordenada: cajas, sacos y bolsas rotuladas por medida. Foto vertical.</span>
+          </div>
+          <img src="img/fotos/almacen.webp" alt="Sacos de mercadería apilados en el almacén" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </figure>
+        <div class="route-txt" data-reveal style="--d:80ms"><h3>Lo guardamos ordenado</h3></div></li>
+      <li><figure class="shot shot-tall" data-reveal>
+        <div class="shot-in">
+          <div class="shot-guide">
+            <span class="shot-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+            <span class="shot-lbl">Foto pendiente</span>
+            <strong>Pedido listo</strong>
+            <span class="shot-tip">Un pedido empacado y rotulado, listo para entregar. Foto vertical.</span>
+          </div>
+          <img src="img/fotos/despacho.webp" alt="Sacos con tarugos y capuchones empacados, listos para entregar" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </figure>
+        <div class="route-txt" data-reveal style="--d:80ms"><h3>Preparamos tu pedido</h3></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="lines" id="productos" aria-labelledby="h-productos">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2 id="h-productos" data-split>Lo que fabricamos</h2>
+      <p>Toca una familia para ver medidas y acabados.</p>
+    </div>
+    <div class="lines-grid" id="lineas"></div>
+  </div>
+</section>
+
+<section class="owner on-dark" aria-labelledby="h-owner">
+  <div class="wrap owner-grid">
+    <figure class="shot shot-owner" data-reveal>
+        <div class="shot-in">
+          <div class="shot-guide">
+            <span class="shot-cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.2"/></svg></span>
+            <span class="shot-lbl">Foto pendiente</span>
+            <strong>El dueño con un cliente</strong>
+            <span class="shot-tip">El dueño atendiendo a un cliente en el mostrador o en el taller, mostrándole una pieza. Foto horizontal, natural.</span>
+          </div>
+          <img src="img/fotos/atencion.webp" alt="El dueño de Solución Cirilo junto a su mercadería en el almacén" loading="lazy" decoding="async" onerror="this.remove()">
+        </div>
+      </figure>
+    <div class="owner-copy">
+      <h2 id="h-owner" data-reveal data-split>Te atiende quien fabrica</h2>
+      <p class="lead" data-reveal style="--d:80ms">Te ayudamos a elegir la pieza correcta, sea un millar o una sola.</p>
+      <div class="cta-row" data-reveal style="--d:160ms">
+        <a class="btn btn-light" href="https://wa.me/51983457198?text=Hola%20Soluci%C3%B3n%20Cirilo%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>Escribir por <span translate="no">WhatsApp</span></span></a>
+        <a class="btn btn-ghost" href="catalogo.html">Ver catálogo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como" aria-labelledby="h-como">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <h2 id="h-como" data-split>Cómo cotizar</h2>
+      <p>Tres pasos, sin registrarte.</p>
+    </div>
+    <ol class="steps">
+      <li data-reveal><h3>Elige tus productos</h3><p>En el catálogo.</p></li>
+      <li data-reveal style="--d:80ms"><h3>Indica las cantidades</h3><p>En «Mi cotización».</p></li>
+      <li data-reveal style="--d:160ms"><h3>Envíala por WhatsApp</h3><p>Te respondemos con el precio.</p></li>
+    </ol>
+    <a class="btn btn-red btn-lg how-cta" href="catalogo.html" data-reveal style="--d:200ms">Ir al catálogo</a>
+  </div>
+</section>
+
+<section class="contact on-dark" id="contacto" aria-labelledby="h-contacto">
+  <div class="wrap contact-grid">
+    <div data-reveal>
+      <h2 id="h-contacto" data-split>Hablemos de lo que necesitas</h2>
+      <p class="lead">Dinos la medida y la cantidad.</p>
+      <a class="btn btn-light btn-lg" href="https://wa.me/51983457198?text=Hola%20Soluci%C3%B3n%20Cirilo%2C%20quisiera%20cotizar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+        WhatsApp 983&nbsp;457&nbsp;198
+      </a>
+    </div>
+    <dl class="contact-list">
+      <div data-reveal style="--d:210ms"><dt><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>Teléfono y WhatsApp</dt><dd><a href="tel:+51983457198">983&nbsp;457&nbsp;198</a></dd></div>
+      <div data-reveal style="--d:300ms"><dt><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>Correo</dt><dd><a href="mailto:solucioncirilo@hotmail.com">solucioncirilo@hotmail.com</a></dd></div>
+      <div data-reveal style="--d:390ms"><dt><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>Horario</dt><dd>Lunes a viernes, 7:30 a 17:30<br>Sábados, hasta las 12:00</dd></div>
+      <div data-reveal style="--d:480ms"><dt><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></span>RUC</dt><dd>20616826582</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="img/brand/logo-blanco.svg" alt="Solución Cirilo" width="197" height="84" loading="lazy">
+      <p>Fabricantes de ferretería y cerrajería desde hace 16 años. Venta por mayor y menor.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Pie de página">
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="index.html#como">Cómo cotizar</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+  <div class="wrap foot-legal"><p>© 2026 <span translate="no">Solución&nbsp;Cirilo</span>. Todos los derechos reservados.</p></div>
+</footer>
+
+<!-- Botón flotante de WhatsApp (con gorro navideño) -->
+<a class="wa-fab" href="https://wa.me/51983457198?text=Hola%20Soluci%C3%B3n%20Cirilo%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al 983 457 198">
+  <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M15.6 14.2c-.3-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.5.1l-.6.8c-.1.1-.2.2-.4.1-.9-.4-1.7-1-2.3-1.8-.2-.3.2-.3.6-1 .1-.1 0-.3 0-.4l-.6-1.5c-.2-.4-.3-.3-.5-.3h-.4c-.1 0-.4.1-.5.3-.2.2-.7.7-.7 1.6s.7 1.8.8 2c.1.1 1.4 2.1 3.3 2.9 1.2.5 1.7.6 2.3.5.4-.1 1.2-.5 1.3-1 .2-.5.2-.9.1-1z" class="fill"/></svg>
+  <svg class="hat" viewBox="0 0 64 52" aria-hidden="true">
+    <path d="M9 37C11 17 25 4 41 6c10 1 16 8 17 20l-4 2c-3-7-7-10-11-9 4 6 7 12 9 18z" fill="#d32f2f"/>
+    <path d="M30 9c6-2 13 0 17 5" fill="none" stroke="#ff6b6b" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+    <rect x="4" y="33" width="54" height="15" rx="7.5" fill="#fff"/>
+    <circle cx="57" cy="28" r="6.5" fill="#fff"/>
+  </svg>
+</a>
+
+<!-- Zoom de producto -->
+<dialog id="zoom" class="zoom" aria-label="Foto del producto">
+  <form method="dialog"><button class="x" aria-label="Cerrar foto">×</button></form>
+  <img id="zoomImg" alt="" width="560" height="560">
+  <p id="zoomCap"></p>
+</dialog>
+
+<!-- Cotización -->
+<dialog id="quote" class="quote" aria-labelledby="quoteTitle">
+  <div class="q-head">
+    <h2 id="quoteTitle">Mi cotización</h2>
+    <button class="x" type="button" data-close-quote aria-label="Cerrar cotización">×</button>
+  </div>
+  <div class="q-body" id="quoteBody"></div>
+  <div class="q-foot" id="quoteFoot">
+    <div class="field">
+      <label for="qName">Tu nombre o empresa <span class="opt">(opcional)</span></label>
+      <input id="qName" name="nombre" type="text" autocomplete="name" placeholder="Ej. Carpintería Metálica Rojas…">
+    </div>
+    <a class="btn btn-red btn-block" id="sendWa" href="#" target="_blank" rel="noopener">Enviar cotización por WhatsApp</a>
+    <button class="link-btn" type="button" id="clearQuote">Vaciar lista</button>
+  </div>
+</dialog>
+
+<noscript><p style="padding:24px;text-align:center">Activa JavaScript para ver los productos, o escríbenos al WhatsApp 983 457 198.</p></noscript>
+<script src="data/catalog.js"></script>
+<script src="js/sparks.js"></script>
+<script src="js/app.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

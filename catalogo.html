@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo — Solución Cirilo</title>
+<meta name="description" content="Catálogo de ferretería y cerrajería de Solución Cirilo: arandelas, cerrojos, bisagras, ángulos, ganchos y más. Elige la medida y cotiza por WhatsApp.">
+<meta name="theme-color" content="#002146">
+<meta property="og:title" content="Catálogo — Solución Cirilo">
+<meta property="og:description" content="Catálogo de ferretería y cerrajería de Solución Cirilo: arandelas, cerrojos, bisagras, ángulos, ganchos y más. Elige la medida y cotiza por WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/brand/logo-azul.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header on-dark">
+  <div class="wrap bar">
+    <a href="index.html" class="logo" aria-label="Solución Cirilo, inicio"><img src="img/brand/logo-blanco.svg" alt="Solución Cirilo" width="150" height="64"></a>
+    <nav id="mainnav" class="nav" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="index.html#como">Cómo cotizar</a>
+      <a href="index.html#contacto">Contacto</a>
+      <a href="catalogo.html" aria-current="page" class="nav-cat">Catálogo</a>
+    </nav>
+    <div class="bar-actions">
+      <button class="btn-quote" type="button" data-open-quote aria-label="Abrir mi cotización">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>
+        <span class="lbl">Mi cotización</span>
+        <span class="count" id="quoteCount" aria-live="polite">0</span>
+      </button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cat-hero on-dark" aria-labelledby="h-cat">
+  <div class="wrap cat-hero-in">
+    <nav class="crumbs" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Catálogo</span></nav>
+    <h1 id="h-cat">Catálogo</h1>
+    <p class="lead"><span data-stat="lines">18</span> líneas y <span data-stat="items">138</span> presentaciones. Elige la medida, agrégala a tu cotización y envíala por WhatsApp.</p>
+    <form class="search search-xl" id="searchForm" role="search">
+      <label for="q" class="sr">Buscar producto o medida</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+      <input id="q" name="q" type="search" placeholder="Busca por producto o medida, ej. bisagra 3/8…" autocomplete="off" enterkeyhint="search" spellcheck="false">
+    </form>
+    <nav class="fam-jumps" aria-label="Ir a una familia">
+        <a class="fam-jump" href="#f-arandelas">Arandelas</a>
+        <a class="fam-jump" href="#f-cerrajeria">Cerrajería</a>
+        <a class="fam-jump" href="#f-angulos">Ángulos y soportes</a>
+        <a class="fam-jump" href="#f-ganchos">Ganchos</a>
+        <a class="fam-jump" href="#f-puertas">Puertas enrollables</a>
+        <a class="fam-jump" href="#f-fijacion">Fijación</a>
+        <a class="fam-jump" href="#f-otros">Otros</a>
+    </nav>
+  </div>
+  <div class="tape" aria-hidden="true"><div class="tape-inner"></div></div>
+</section>
+
+<section class="catalog" id="catalogo" aria-label="Productos">
+  <div class="wrap cat-layout">
+    <div class="cat-pick-bar">
+      <button class="cat-pick" id="catPick" type="button" aria-haspopup="dialog" aria-controls="catSheet"></button>
+    </div>
+    <nav class="cat-nav" id="catNav" aria-label="Líneas de producto"></nav>
+    <div class="cat-main">
+      <div class="cat-title" id="catTitle"></div>
+      <div class="filters" id="filters"></div>
+      <p class="sr" id="resultsLive" role="status" aria-live="polite"></p>
+      <div class="overview" id="overview" hidden></div>
+      <div class="grid" id="grid"></div>
+      <div class="more" id="more"></div>
+    </div>
+  </div>
+  <dialog class="sheet" id="catSheet" aria-labelledby="catSheetTitle">
+    <div class="sheet-head">
+      <h2 id="catSheetTitle">Elige una línea</h2>
+      <form method="dialog"><button class="x" aria-label="Cerrar">×</button></form>
+    </div>
+    <div class="sheet-body" id="catSheetBody"></div>
+  </dialog>
+</section>
+
+<section class="cat-help" aria-labelledby="h-help">
+  <div class="wrap cat-help-in">
+    <div>
+      <h2 id="h-help">¿No encuentras la medida que buscas?</h2>
+      <p>Escríbenos con la medida y la cantidad, y te decimos si la tenemos.</p>
+    </div>
+    <a class="btn btn-red btn-lg" href="https://wa.me/51983457198?text=Hola%20Soluci%C3%B3n%20Cirilo%2C%20estoy%20buscando%20una%20medida%20que%20no%20est%C3%A1%20en%20el%20cat%C3%A1logo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span>Consultar por <span translate="no">WhatsApp</span></span></a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="img/brand/logo-blanco.svg" alt="Solución Cirilo" width="197" height="84" loading="lazy">
+      <p>Fabricantes de ferretería y cerrajería desde hace 16 años. Venta por mayor y menor.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Pie de página">
+      <a href="index.html#nosotros">Nosotros</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="index.html#como">Cómo cotizar</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+  <div class="wrap foot-legal"><p>© 2026 <span translate="no">Solución&nbsp;Cirilo</span>. Todos los derechos reservados.</p></div>
+</footer>
+
+<!-- Botón flotante de WhatsApp (con gorro navideño) -->
+<a class="wa-fab" href="https://wa.me/51983457198?text=Hola%20Soluci%C3%B3n%20Cirilo%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp al 983 457 198">
+  <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M15.6 14.2c-.3-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.5.1l-.6.8c-.1.1-.2.2-.4.1-.9-.4-1.7-1-2.3-1.8-.2-.3.2-.3.6-1 .1-.1 0-.3 0-.4l-.6-1.5c-.2-.4-.3-.3-.5-.3h-.4c-.1 0-.4.1-.5.3-.2.2-.7.7-.7 1.6s.7 1.8.8 2c.1.1 1.4 2.1 3.3 2.9 1.2.5 1.7.6 2.3.5.4-.1 1.2-.5 1.3-1 .2-.5.2-.9.1-1z" class="fill"/></svg>
+  <svg class="hat" viewBox="0 0 64 52" aria-hidden="true">
+    <path d="M9 37C11 17 25 4 41 6c10 1 16 8 17 20l-4 2c-3-7-7-10-11-9 4 6 7 12 9 18z" fill="#d32f2f"/>
+    <path d="M30 9c6-2 13 0 17 5" fill="none" stroke="#ff6b6b" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+    <rect x="4" y="33" width="54" height="15" rx="7.5" fill="#fff"/>
+    <circle cx="57" cy="28" r="6.5" fill="#fff"/>
+  </svg>
+</a>
+
+<!-- Zoom de producto -->
+<dialog id="zoom" class="zoom" aria-label="Foto del producto">
+  <form method="dialog"><button class="x" aria-label="Cerrar foto">×</button></form>
+  <img id="zoomImg" alt="" width="560" height="560">
+  <p id="zoomCap"></p>
+</dialog>
+
+<!-- Cotización -->
+<dialog id="quote" class="quote" aria-labelledby="quoteTitle">
+  <div class="q-head">
+    <h2 id="quoteTitle">Mi cotización</h2>
+    <button class="x" type="button" data-close-quote aria-label="Cerrar cotización">×</button>
+  </div>
+  <div class="q-body" id="quoteBody"></div>
+  <div class="q-foot" id="quoteFoot">
+    <div class="field">
+      <label for="qName">Tu nombre o empresa <span class="opt">(opcional)</span></label>
+      <input id="qName" name="nombre" type="text" autocomplete="name" placeholder="Ej. Carpintería Metálica Rojas…">
+    </div>
+    <a class="btn btn-red btn-block" id="sendWa" href="#" target="_blank" rel="noopener">Enviar cotización por WhatsApp</a>
+    <button class="link-btn" type="button" id="clearQuote">Vaciar lista</button>
+  </div>
+</dialog>
+
+<noscript><p style="padding:24px;text-align:center">Activa JavaScript para ver el catálogo, o escríbenos al WhatsApp 983 457 198.</p></noscript>
+<script src="data/catalog.js"></script>
+<script src="js/app.js"></script>
+<script src="js/catalogo.js"></script>
+</body>
+</html>
